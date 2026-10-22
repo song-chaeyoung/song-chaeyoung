@@ -2,7 +2,7 @@
 
 AI 시대에 더 효율적이고 나은 서비스를 만들기 위해, 사람과 기술을 어떻게 연결할지 늘 고민합니다.
 
-[Velog](https://velog.io/@scy512/posts) · [Email](mailto:chaengdev@gmail.com)
+[Resume](https://song-chaeyoung.github.io/resume/) · [Velog](https://velog.io/@scy512/posts) · [Email](mailto:chaengdev@gmail.com)
 
 ## 요즘 하는 일
 
